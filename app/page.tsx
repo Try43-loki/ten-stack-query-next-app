@@ -1,9 +1,8 @@
-import AllMovieComponent from "@/features/movie/components/AllMovieComponent";
 
 const page = () => {
   return (
     <div>
-      <AllMovieComponent />
+      home page
     </div>
   );
 };

@@ -1,13 +1,12 @@
 import AllMovieComponent from "@/features/movie/components/AllMovieComponent";
 import React from "react";
 
-const page = () => {
+const MoviePage = () => {
   return (
-    <div>
+    <>
       <AllMovieComponent />
-
-    </div>
+    </>
   );
 };
 
-export default page;
+export default MoviePage;
